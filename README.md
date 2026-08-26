@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi, I'm Kirby 👋
 
-<!--
-**Kirby30-ops/Kirby30-ops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior web developer focused on **HTML, CSS, and JavaScript**. I'm currently building projects to sharpen my frontend skills and taking on freelance work.
 
-Here are some ideas to get you started:
+- 🔭 Currently building small web projects to grow my portfolio
+- 🌱 Learning: JavaScript fundamentals, responsive design
+- 💼 Open to: freelance and junior web developer roles
+- 📫 Reach me: @johnrobillos01@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Tools I use
+`HTML5` `CSS3` `JavaScript`
+
+---
+⭐ Check out my pinned repositories below for examples of my work.
